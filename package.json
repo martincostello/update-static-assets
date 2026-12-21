@@ -50,7 +50,7 @@
     "@octokit/plugin-rest-endpoint-methods": "18.0.0",
     "glob": "15.0.8",
     "jsdom": "31.3.0",
-    "lru-cache": "11.6.0",
+    "lru-cache": "11.6.1",
     "undici": "8.14.1",
     "uuid": "14.0.3"
   },
